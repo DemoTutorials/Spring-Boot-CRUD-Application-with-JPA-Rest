@@ -1,0 +1,229 @@
+[{
+  "empName": "Aniket Vaishampayan",
+  "empEmail": "aniket.vaishampayan@company.com",
+  "contactNo": "7066702384",
+  "address": "Pen, Maharashtra",
+  "salary": 75000.50,
+  "birthDate": "09-Nov-1996",
+  "bloodGroup": "O_POSITIVE"
+},
+  {
+    "empName": "Ajinkya Deshmukh",
+    "empEmail": "ajinkyadeshmukh@company.com",
+    "contactNo": "8963536988",
+    "address": "Mumbai, Maharashtra",
+    "salary": 85000.50,
+    "birthDate": "10-Oct-1995",
+    "bloodGroup": "AB_POSITIVE"
+  },
+  {
+    "empName": "Ashutosh Kulkarni",
+    "empEmail": "ashutosh.kulkarni@company.com",
+    "contactNo": "9988776655",
+    "address": "Nagpur, Maharashtra",
+    "salary": 88000.75,
+    "birthDate": "05-Dec-1992",
+    "bloodGroup": "O_POSITIVE"
+  },
+  {
+    "empName": "Sneha Deshmukh",
+    "empEmail": "sneha.deshmukh@company.com",
+    "contactNo": "9090909090",
+    "address": "Nashik, Maharashtra",
+    "salary": 54000.25,
+    "birthDate": "18-Jul-1999",
+    "bloodGroup": "AB_POSITIVE"
+  },
+  {
+    "empName": "Rohit Sharma",
+    "empEmail": "rohit.sharma@company.com",
+    "contactNo": "9345678123",
+    "address": "Delhi, India",
+    "salary": 100000,
+    "birthDate": "01-Mar-1990",
+    "bloodGroup": "O_POSITIVE"
+  }
+]
+
+[
+  {
+    "empName": "Ajinkya Deshmukh",
+    "empEmail": "ajinkyadeshmukh@company.com",
+    "contactNo": "8963536988",
+    "address": "Mumbai, Maharashtra",
+    "salary": 85000.50,
+    "birthDate": "10-Oct-1995",
+    "bloodGroup": "AB_POSITIVE"
+  },
+  {
+    "empName": "Priya Sharma",
+    "empEmail": "priya.sharma@company.com",
+    "contactNo": "9876543210",
+    "address": "Pune, Maharashtra",
+    "salary": 92000.00,
+    "birthDate": "15-Mar-1993",
+    "bloodGroup": "O_POSITIVE"
+  },
+  {
+    "empName": "Rahul Patil",
+    "empEmail": "rahul.patil@company.com",
+    "contactNo": "9765432189",
+    "address": "Nagpur, Maharashtra",
+    "salary": 68000.75,
+    "birthDate": "22-Jul-1998",
+    "bloodGroup": "A_POSITIVE"
+  },
+  {
+    "empName": "Sneha Joshi",
+    "empEmail": "sneha.joshi@company.com",
+    "contactNo": "9823456781",
+    "address": "Thane, Maharashtra",
+    "salary": 105000.00,
+    "birthDate": "05-Nov-1990",
+    "bloodGroup": "B_NEGATIVE"
+  },
+  {
+    "empName": "Vikram Singh",
+    "empEmail": "vikram.singh@company.com",
+    "contactNo": "9134567890",
+    "address": "Nashik, Maharashtra",
+    "salary": 72000.25,
+    "birthDate": "18-Feb-1996",
+    "bloodGroup": "O_NEGATIVE"
+  },
+  {
+    "empName": "Neha Gupta",
+    "empEmail": "neha.gupta@company.com",
+    "contactNo": "9898765432",
+    "address": "Aurangabad, Maharashtra",
+    "salary": 88000.00,
+    "birthDate": "30-May-1994",
+    "bloodGroup": "A_NEGATIVE"
+  },
+  {
+    "empName": "Saurabh Kulkarni",
+    "empEmail": "saurabh.kulkarni@company.com",
+    "contactNo": "9423456789",
+    "address": "Kolhapur, Maharashtra",
+    "salary": 78000.50,
+    "birthDate": "12-Aug-1997",
+    "bloodGroup": "AB_NEGATIVE"
+  },
+  {
+    "empName": "Aishwarya Rao",
+    "empEmail": "aishwarya.rao@company.com",
+    "contactNo": "9012345678",
+    "address": "Navi Mumbai, Maharashtra",
+    "salary": 112000.00,
+    "birthDate": "25-Dec-1992",
+    "bloodGroup": "B_POSITIVE"
+  },
+  {
+    "empName": "Rohan Mehta",
+    "empEmail": "rohan.mehta@company.com",
+    "contactNo": "8796543210",
+    "address": "Solapur, Maharashtra",
+    "salary": 65000.00,
+    "birthDate": "08-Apr-1999",
+    "bloodGroup": "O_POSITIVE"
+  },
+  {
+    "empName": "Kavita Deshpande",
+    "empEmail": "kavita.deshpande@company.com",
+    "contactNo": "9988776655",
+    "address": "Amravati, Maharashtra",
+    "salary": 95000.75,
+    "birthDate": "14-Sep-1991",
+    "bloodGroup": "A_POSITIVE"
+  },
+  {
+    "empName": "Aditya Jadhav",
+    "empEmail": "aditya.jadhav@company.com",
+    "contactNo": "9763124580",
+    "address": "Sangli, Maharashtra",
+    "salary": 82000.00,
+    "birthDate": "03-Jun-1995",
+    "bloodGroup": "AB_POSITIVE"
+  },
+  {
+    "empName": "Shruti Iyer",
+    "empEmail": "shruti.iyer@company.com",
+    "contactNo": "9821345678",
+    "address": "Mumbai, Maharashtra",
+    "salary": 108500.25,
+    "birthDate": "19-Jan-1993",
+    "bloodGroup": "B_POSITIVE"
+  },
+  {
+    "empName": "Nikhil Kamble",
+    "empEmail": "nikhil.kamble@company.com",
+    "contactNo": "9135678901",
+    "address": "Pimpri Chinchwad, Maharashtra",
+    "salary": 74000.00,
+    "birthDate": "27-Oct-1996",
+    "bloodGroup": "O_NEGATIVE"
+  },
+  {
+    "empName": "Pooja Nair",
+    "empEmail": "pooja.nair@company.com",
+    "contactNo": "8877665544",
+    "address": "Akola, Maharashtra",
+    "salary": 89000.50,
+    "birthDate": "09-Mar-1994",
+    "bloodGroup": "A_NEGATIVE"
+  },
+  {
+    "empName": "Yashwant Chavan",
+    "empEmail": "yashwant.chavan@company.com",
+    "contactNo": "9421678903",
+    "address": "Satara, Maharashtra",
+    "salary": 71000.00,
+    "birthDate": "21-Jul-1998",
+    "bloodGroup": "AB_NEGATIVE"
+  },
+  {
+    "empName": "Anjali Verma",
+    "empEmail": "anjali.verma@company.com",
+    "contactNo": "9812345678",
+    "address": "Nagpur, Maharashtra",
+    "salary": 97500.00,
+    "birthDate": "16-Apr-1992",
+    "bloodGroup": "B_NEGATIVE"
+  },
+  {
+    "empName": "Siddharth Bhosale",
+    "empEmail": "siddharth.bhosale@company.com",
+    "contactNo": "9765432109",
+    "address": "Mumbai, Maharashtra",
+    "salary": 86000.75,
+    "birthDate": "04-Dec-1995",
+    "bloodGroup": "O_POSITIVE"
+  },
+  {
+    "empName": "Divya Reddy",
+    "empEmail": "divya.reddy@company.com",
+    "contactNo": "9890123456",
+    "address": "Thane, Maharashtra",
+    "salary": 118000.00,
+    "birthDate": "11-Aug-1990",
+    "bloodGroup": "A_POSITIVE"
+  },
+  {
+    "empName": "Omkar Gaikwad",
+    "empEmail": "omkar.gaikwad@company.com",
+    "contactNo": "9045678901",
+    "address": "Pune, Maharashtra",
+    "salary": 69000.00,
+    "birthDate": "29-May-1997",
+    "bloodGroup": "AB_POSITIVE"
+  },
+  {
+    "empName": "Meera Pillai",
+    "empEmail": "meera.pillai@company.com",
+    "contactNo": "9923456789",
+    "address": "Navi Mumbai, Maharashtra",
+    "salary": 102500.50,
+    "birthDate": "07-Feb-1994",
+    "bloodGroup": "B_POSITIVE"
+  }
+]

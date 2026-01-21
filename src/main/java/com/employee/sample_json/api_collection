@@ -1,0 +1,81 @@
+JPA REST queries
+AND,OR,IN,NOT IN,BETWEEN,CONTAINING,LIKE,First3,Top3,IGNORE-CASE,AFTER,BEFORE,DISTINCT,getAllByOrderByNameDesc
+
+API Collection:-
+
+Create:- http://localhost:8081/employee
+
+Json:-
+{
+    "empName": "Ashutosh Kulkarni",
+    "empEmail": "ashutosh.kulkarni@company.com",
+    "contactNo": "9988776655",
+    "address": "Nagpur, Maharashtra",
+    "salary": 88000.75,
+    "birthDate": "05-Dec-1992",
+    "bloodGroup": "O_POSITIVE"
+  }
+
+Update:- http://localhost:8081/employee/4
+
+Json:-
+{
+    "empName": "Ashutosh Kulkarni",
+    "empEmail": "ashutosh.kulkarni@company.com",
+    "contactNo": "9988776655",
+    "address": "Nagpur, Maharashtra",
+    "salary": 88000.75,
+    "birthDate": "05-Dec-1992",
+    "bloodGroup": "O_POSITIVE"
+  }
+
+  Patch Update:- http://localhost:8081/employee/4
+
+  Json:-
+  {
+      "empName": "Ashutosh Kulkarni",
+      "empEmail": "ashutosh.kulkarni@company.com",
+      "contactNo": "9988776655",
+      "address": "Nagpur, Maharashtra",
+      "salary": 88000.75,
+      "birthDate": "05-Dec-1992",
+      "bloodGroup": "O_POSITIVE"
+    }
+
+Get All:- http://localhost:8081/employee
+
+Get By ID:- http://localhost:8081/employee/2
+
+Delete By ID:- http://localhost:8081/employee/2
+
+getEmployeeByNameAndEmail:- http://localhost:8081/employee/getEmployeeByNameAndEmail?name=Sneha+Joshi&email=sneha.joshi%40company.com
+
+getEmployeeByNameOrEmail:- http://localhost:8081/employee/getEmployeeByNameOrEmail?name=Sneha+Joshi&email=kavita.deshpande%40company.com
+
+getEmployeeByNameIgnoreCase:- http://localhost:8081/employee/getEmployeeByNameIgnoreCase?name=sneha
+
+getEmployeeByNameContaining:- http://localhost:8081/employee/getEmployeeByNameContaining?name=r
+
+getAllEmployeeByOrderByNameDesc:- http://localhost:8081/employee/getAllEmployeeByOrderByNameDesc
+
+getFirst3EmployeeByOrderByBirthDateDesc:- http://localhost:8081/employee/getFirst3EmployeeByOrderByBirthDateDesc
+
+getTop4EmployeeByOrderByBirthDateAsc:- http://localhost:8081/employee/getTop4EmployeeByOrderByBirthDateAsc
+
+getEmployeeBirthDateAfter:- http://localhost:8081/employee/getEmployeeBirthDateAfter?birthDate=1994-02-07
+
+getEmployeeBirthDateBefore:- http://localhost:8081/employee/getEmployeeBirthDateBefore?birthDate=1994-02-07
+
+getEmpBirthDateAfter:- http://localhost:8081/employee/getEmpBirthDateAfter?birthDate=1994-02-07
+
+getEmpBirthDateBefore:- http://localhost:8081/employee/getEmpBirthDateBefore?birthDate=1994-02-07
+
+getEmployeeBirthDateBetween:- http://localhost:8081/employee/getEmployeeBirthDateBetween?startDate=1992-04-16&endDate=1994-02-07
+
+getEmpBirthDateBetween:- http://localhost:8081/employee/getEmpBirthDateBetween?startDate=1992-04-16&endDate=1994-02-07
+
+getEmployeeByNameNotIn:- http://localhost:8081/employee/getEmployeeByNameNotIn?name=Priya+Sharma%2CSneha%2CSneha+Joshi%2CAnjali+Verma
+
+getEmployeeByBirthDateIn:- http://localhost:8081/employee/getEmployeeByBirthDateIn?birthDate=1991-09-14%2C1995-06-03
+
+getEmployeeByBirthDateNotIn:- http://localhost:8081/employee/getEmployeeByBirthDateNotIn?birthDate=1991-09-14%2C1995-06-03
